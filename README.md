@@ -34,7 +34,8 @@ A imagem abaixo é uma **representação ilustrativa** da interface de terminal 
 sistema-de-batalha-rpg/
 ├── main.py        # Criação dos personagens e sequência de ações
 ├── personagem.py  # Classe base e subclasses
-└── README.md      # Documentação do projeto
+├── requirements.txt # Dependências do projeto
+└── README.md        # Documentação do projeto
 ```
 
 ## ▶️ Como executar
