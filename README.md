@@ -52,10 +52,10 @@ git clone https://github.com/thiagobgmartins07-source/sistema-de-batalha-rpg.git
 cd sistema-de-batalha-rpg
 ```
 
-4. Instale a dependência Rich:
+4. Instale as dependências do projeto:
 
 ```bash
-pip install rich
+pip install -r requirements.txt
 ```
 
 5. Execute:
@@ -65,6 +65,10 @@ python main.py
 ```
 
 No Windows, se necessário, utilize `py main.py`.
+
+## 📦 Dependências
+
+As bibliotecas externas utilizadas pelo projeto estão listadas em `requirements.txt`. Para instalar todas de uma vez, execute `pip install -r requirements.txt`.
 
 ## 🧠 Conceitos praticados
 
