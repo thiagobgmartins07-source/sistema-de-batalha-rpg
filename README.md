@@ -1,61 +1,72 @@
 # ⚔️ Sistema de Batalha RPG em Python
 
-Projeto desenvolvido em Python que simula batalhas entre personagens, utilizando Programação Orientada a Objetos (POO).
+Projeto de terminal que simula batalhas entre personagens. Foi desenvolvido para praticar Programação Orientada a Objetos em Python, utilizando uma classe abstrata como base para diferentes tipos de personagens.
 
-## Funcionalidades
+## ✨ Funcionalidades
 
-- Criação de personagens com nome e vida.
-- Classes de personagens Guerreiro e Mago.
-- Sistema de ataques com dano aleatório.
-- Escolha aleatória de golpes.
-- Sistema de recebimento de dano.
-- Recuperação de vida.
-- Exibição das ações utilizando Rich.
+- Criação de personagens do tipo Guerreiro e Mago.
+- Ataques com dano gerado aleatoriamente.
+- Escolha aleatória do golpe utilizado.
+- Redução da vida do personagem atingido.
+- Limite mínimo de zero pontos de vida ao receber dano.
+- Recuperação de vida com valores aleatórios.
+- Mensagens coloridas no terminal com a biblioteca Rich.
 
-## Tecnologias utilizadas
+## 🧰 Tecnologias e conceitos
 
-- Python 3
-- Programação Orientada a Objetos (POO)
-- Classes abstratas
-- Herança
-- Métodos
-- Biblioteca Rich
+- **Python 3**
+- **Programação Orientada a Objetos (POO)**
+- **Herança** — Guerreiro e Mago reutilizam a estrutura de Personagem.
+- **Classe abstrata (ABC)** — define o método de cura que as subclasses implementam.
+- **Sobrescrita de métodos** — cada tipo de personagem apresenta sua própria mensagem de cura.
+- **Módulos e imports** — separação entre a execução e as classes.
+- **Rich** — formatação das mensagens no terminal.
 
-## Estrutura do projeto
+## 📁 Estrutura do projeto
 
 ```text
 sistema-de-batalha-rpg/
-│
-├── main.py
-├── personagem.py
-└── README.md
+├── main.py        # Criação dos personagens e sequência de ações
+├── personagem.py  # Classe base e subclasses
+└── README.md      # Documentação do projeto
 ```
 
-## Como executar
+## ▶️ Como executar
 
-1. Instale o Python 3.
-2. Instale a biblioteca Rich:
+1. Instale o [Python 3](https://www.python.org/downloads/).
+2. Clone o repositório:
+
+```bash
+git clone https://github.com/thiagobgmartins07-source/sistema-de-batalha-rpg.git
+```
+
+3. Entre na pasta:
+
+```bash
+cd sistema-de-batalha-rpg
+```
+
+4. Instale a dependência Rich:
 
 ```bash
 pip install rich
 ```
 
-3. Execute o projeto:
+5. Execute:
 
 ```bash
 python main.py
 ```
 
-## Conceitos praticados
+No Windows, se necessário, utilize `py main.py`.
 
-- Criação e utilização de classes.
-- Encapsulamento de comportamentos em métodos.
-- Herança entre classes.
-- Classes abstratas com ABC.
-- Sobrescrita de métodos.
-- Importação e organização de módulos.
+## 🧠 Conceitos praticados
 
-## Objetivo
+Este projeto foi utilizado para exercitar a criação de classes, atributos e métodos, herança, classes abstratas com `ABC`, sobrescrita de métodos e organização de código em módulos.
 
-Praticar os fundamentos de Python e Programação Orientada a Objetos por meio de um projeto prático.
+## 👨‍💻 Autor
 
+**Thiago Borges**
+
+- [GitHub](https://github.com/thiagobgmartins07-source)
+- [LinkedIn](https://www.linkedin.com/in/thiago-bg-mts/)
