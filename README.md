@@ -2,6 +2,12 @@
 
 Projeto de terminal que simula batalhas entre personagens. Foi desenvolvido para praticar Programação Orientada a Objetos em Python, utilizando uma classe abstrata como base para diferentes tipos de personagens.
 
+## 🖥️ Demonstração visual
+
+A imagem abaixo é uma **representação ilustrativa** da interface de terminal e das funcionalidades do projeto; não é uma captura real de uma execução.
+
+![Demonstração ilustrativa](assets/demo-batalha-rpg.svg)
+
 ## ✨ Funcionalidades
 
 - Criação de personagens do tipo Guerreiro e Mago.
